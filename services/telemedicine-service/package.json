@@ -4,8 +4,8 @@
   "description": "Telemedicine Service",
   "main": "Server.js",
   "scripts": {
-    "start": "node Server.js",
-    "dev": "nodemon Server.js"
+    "start": "node init && node Server.js",
+    "dev": "node init && nodemon Server.js"
   },
   "dependencies": {
     "cors": "^2.8.5",

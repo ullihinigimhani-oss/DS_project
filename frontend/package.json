@@ -5,11 +5,11 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "start": "npm run preview"
+    "start": "node init && npm run preview"
   },
   "devDependencies": {
     "@eslint/js": "^9.24.0",

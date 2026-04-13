@@ -4,8 +4,8 @@
   "description": "Doctor Service",
   "main": "Server.js",
   "scripts": {
-    "start": "node Server.js",
-    "dev": "nodemon Server.js"
+    "start": "node init && node Server.js",
+    "dev": "node init && nodemon Server.js"
   },
   "dependencies": {
     "express": "^4.18.2",

@@ -4,8 +4,8 @@
   "description": "API Gateway for Smart Healthcare Platform",
   "main": "Server.js",
   "scripts": {
-    "start": "node Server.js",
-    "dev": "nodemon Server.js",
+    "start": "node init && node Server.js",
+    "dev": "node init && nodemon Server.js",
     "test": "jest --coverage"
   },
   "keywords": [
